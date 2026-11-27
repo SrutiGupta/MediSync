@@ -260,9 +260,8 @@ Interactive dashboards use charting libraries to present hospital-related operat
 
 | Resource | Link |
 |---|---|
-| Live Application | [MediSync](https://medisync-amber.vercel.app/) |
+| Live Application | [MediSync](https://medi-sync-neon.vercel.app/) |
 | GitHub Repository | [SrutiGupta/MediSync](https://github.com/SrutiGupta/MediSync) |
-| Backend Deployment | [MediSync API](https://medisync-backend-m9h0.onrender.com) |
 
 *Note: The backend deployment URL exposes the deployed service; individual API endpoints depend on the application routes.*
 
